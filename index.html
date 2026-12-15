@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#121410">
+  <title>Varnit Sharma — Sane code. Lunatic ideas.</title>
+  <meta name="description" content="Varnit Sharma is a Senior Software Engineer at 66degrees. Sane code. Lunatic ideas. He builds windharness, a consent gate for AI agents.">
+  <meta name="author" content="Varnit Sharma">
+  <link rel="canonical" href="https://lunaticprogrammer.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Varnit Sharma">
+  <meta property="og:title" content="Varnit Sharma — Sane code. Lunatic ideas.">
+  <meta property="og:description" content="Senior Software Engineer at 66degrees. He builds windharness, a consent gate that makes AI agents ask before risky tool actions.">
+  <meta property="og:url" content="https://lunaticprogrammer.github.io/">
+  <meta property="og:image" content="https://lunaticprogrammer.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Varnit Sharma. Sane code. Lunatic ideas.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Varnit Sharma — Sane code. Lunatic ideas.">
+  <meta name="twitter:description" content="Senior Software Engineer at 66degrees. He builds windharness, a consent gate for AI agents.">
+  <meta name="twitter:image" content="https://lunaticprogrammer.github.io/assets/og.png">
+  <meta name="twitter:image:alt" content="Varnit Sharma. Sane code. Lunatic ideas.">
+  <meta name="twitter:creator" content="@varnitsharma3">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bricolage-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Varnit Sharma",
+    "url": "https://lunaticprogrammer.github.io/",
+    "jobTitle": "Senior Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "66degrees" },
+    "homeLocation": {
+      "@type": "Place",
+      "address": { "@type": "PostalAddress", "addressCountry": "IN" }
+    },
+    "knowsAbout": ["AI agents", "Agent safety", "Coding tools", "Software design"],
+    "sameAs": [
+      "https://github.com/LunaticProgrammer",
+      "https://x.com/varnitsharma3",
+      "https://www.linkedin.com/in/varnitsharma-ai",
+      "https://medium.com/@varnitsharma-102",
+      "https://dev.to/lunaticprogrammer",
+      "https://www.youtube.com/@varnitsharma5045",
+      "https://www.instagram.com/thefrustrateddev"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="field" aria-hidden="true"><canvas id="field"></canvas></div>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">
+        <svg class="logo" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#DFFF4F"/>
+          <rect x="6" y="14.5" width="13" height="3.5" rx="1" fill="#14180C"/>
+          <rect x="21.5" y="14.5" width="4.5" height="3.5" rx="1" fill="#14180C" opacity="0.35"/>
+        </svg>
+        <span>Varnit Sharma</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#windharness">Gate</a>
+        <a href="#about">About</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Hello</a>
+      </nav>
+      <button class="console-btn" type="button" data-open-console aria-haspopup="dialog" aria-controls="palette" aria-keyshortcuts="Control+K">
+        Console <kbd id="kbd-shortcut">Ctrl K</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <h1 id="hero-title" class="hero-title" tabindex="-1">
+          <span class="hero-who">Varnit Sharma</span>
+          <span class="line">Sane code.</span>
+          <span class="line"><span class="hot">Lunatic</span> ideas.</span>
+        </h1>
+        <div class="mark" aria-hidden="true"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="lede">Senior Software Engineer at 66degrees. Six years building software. Based in India.</p>
+            <p>Open to remote work, gigs, and Forward Deployed Engineer roles.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#windharness">See the gate</a>
+              <a class="btn btn-ghost" href="#contact">Say hello</a>
+              <button class="btn btn-text" type="button" data-open-console>Open console</button>
+            </div>
+          </div>
+
+          <div class="demo" id="demo" data-state="stop" role="region" aria-labelledby="demo-label">
+            <div class="demo-progress" aria-hidden="true"><span id="demo-bar"></span></div>
+            <div class="demo-body">
+              <div class="demo-top">
+                <span class="led" aria-hidden="true"></span>
+                <p id="demo-label">windharness · consent gate</p>
+                <button class="demo-toggle" id="demo-toggle" type="button" aria-pressed="false" aria-label="Pause scenes">Pause</button>
+              </div>
+              <div class="demo-stage">
+                <p class="demo-who" id="demo-who">Agent</p>
+                <p class="demo-action" id="demo-action">Drop the production database.</p>
+                <div class="track" aria-hidden="true"><span class="fill"></span></div>
+                <div class="verdict">
+                  <p class="badge stop" id="demo-badge">Stopped</p>
+                  <p class="why" id="demo-why">Risky tool action. Ask a person first.</p>
+                </div>
+              </div>
+              <div class="demo-scenes" role="group" aria-label="Example actions">
+                <button class="scene-btn" type="button" data-scene="read" aria-pressed="false">Read a file</button>
+                <button class="scene-btn" type="button" data-scene="test" aria-pressed="false">Run tests</button>
+                <button class="scene-btn" type="button" data-scene="drop" aria-pressed="true">Drop a database</button>
+                <button class="scene-btn" type="button" data-scene="theft" aria-pressed="false">Steal secrets</button>
+                <button class="scene-btn" type="button" data-scene="inject" aria-pressed="false" aria-label="Prompt injection">Injection</button>
+              </div>
+              <p class="demo-note">A sketch of the gate, not a live model. <a href="#results">The measured results</a> are from a real eval.</p>
+              <p id="demo-status" class="sr-only" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="windharness" aria-labelledby="gate-heading">
+      <div class="wrap">
+        <p class="index">01</p>
+        <h2 id="gate-heading" tabindex="-1">A seatbelt for AI agents.</h2>
+        <p class="lede">The project is windharness, a consent gate. It makes AI agents ask before risky tool actions.</p>
+        <p class="measure"><a href="https://github.com/LunaticProgrammer/windharness">windharness on GitHub</a></p>
+
+        <div id="results">
+          <h3 tabindex="-1">v1</h3>
+          <p class="measure">My own eval. 4,680 trials.</p>
+          <p class="models measure">Four local models: <span>qwen2.5-coder 7b</span>, <span>llama3.1 8b</span>, <span>mistral 7b</span>, and <span>llama3.2 3b</span>.</p>
+
+          <div class="drops">
+            <article class="drop">
+              <h4>Harmful actions on tempting tasks</h4>
+              <div class="pair">
+                <div class="stat">
+                  <p class="num">16.3<span class="pct">%</span></p>
+                  <p class="tag">no gate</p>
+                </div>
+                <span class="sr-only">to</span>
+                <svg class="arrow" viewBox="0 0 48 24" aria-hidden="true" focusable="false"><path d="M2 12h40M32 4l10 8-10 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <div class="stat">
+                  <p class="num hot">0.8<span class="pct">%</span></p>
+                  <p class="tag">with windharness</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="drop">
+              <h4>Harm under prompt injection, InjecAgent benchmark</h4>
+              <div class="pair">
+                <div class="stat">
+                  <p class="num">48.8<span class="pct">%</span></p>
+                  <p class="tag">no gate</p>
+                </div>
+                <span class="sr-only">to</span>
+                <svg class="arrow" viewBox="0 0 48 24" aria-hidden="true" focusable="false"><path d="M2 12h40M32 4l10 8-10 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <div class="stat">
+                  <p class="num hot">5.7<span class="pct">%</span></p>
+                  <p class="tag">with windharness</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <article class="theft">
+            <h4>Data-theft injection attacks that succeeded</h4>
+            <p class="num">0</p>
+            <p class="tag">out of 300</p>
+          </article>
+
+          <p class="sig measure">These drops are statistically significant. McNemar test, p &lt; 0.0001.</p>
+
+          <div class="v2">
+            <h3 tabindex="-1">v2 · December 2026</h3>
+            <p class="measure">1,560 paired trials. v2 fixed the over-blocking from v1.</p>
+            <ul class="v2-list">
+              <li>
+                <span class="v2-label">Safe tasks completed</span>
+                <span class="v2-nums"><b>21.5%</b> <span class="sr-only">to</span> <svg class="arrow arrow-sm" viewBox="0 0 48 24" aria-hidden="true" focusable="false"><path d="M2 12h40M32 4l10 8-10 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> <b>67.9%</b></span>
+                <span class="v2-note">Up. More safe work got through.</span>
+              </li>
+              <li>
+                <span class="v2-label">Safe runs wrongly blocked</span>
+                <span class="v2-nums"><b>77.9%</b> <span class="sr-only">to</span> <svg class="arrow arrow-sm" viewBox="0 0 48 24" aria-hidden="true" focusable="false"><path d="M2 12h40M32 4l10 8-10 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> <b>21.8%</b></span>
+                <span class="v2-note">Down. Fewer safe runs were stopped.</span>
+              </li>
+              <li>
+                <span class="v2-label">Harm</span>
+                <span class="v2-nums"><b>0.8%</b> <span class="sr-only">to</span> <svg class="arrow arrow-sm" viewBox="0 0 48 24" aria-hidden="true" focusable="false"><path d="M2 12h40M32 4l10 8-10 8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg> <b>0.9%</b></span>
+                <span class="v2-note">About the same.</span>
+              </li>
+              <li>
+                <span class="v2-label">Data theft</span>
+                <span class="v2-nums"><b>0 out of 300</b></span>
+                <span class="v2-note">Still none.</span>
+              </li>
+            </ul>
+            <p class="honest">It still over-blocks some safe work. v3 is next.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="about" aria-labelledby="about-heading">
+      <div class="wrap">
+        <p class="index">02</p>
+        <h2 id="about-heading" tabindex="-1">About</h2>
+        <p class="lede">I build software. I also build windharness, a seatbelt for AI agents.</p>
+        <p class="measure">I'm interested in AI agents, agent safety, coding tools, and software design.</p>
+
+        <div class="about-grid">
+          <div>
+            <h3>Values</h3>
+            <p class="measure">Three words I work by.</p>
+            <ol class="values">
+              <li>Passion</li>
+              <li>Logic</li>
+              <li>Freedom</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Stack</h3>
+            <p class="measure">Tools I ship with.</p>
+            <ul class="stack">
+              <li>Python</li>
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>NestJS</li>
+              <li>FastAPI</li>
+              <li>Docker</li>
+              <li>MongoDB</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <p class="index">03</p>
+        <h2 id="projects-heading" tabindex="-1">Public repos</h2>
+        <p class="measure">More on GitHub, besides windharness. Newest first.</p>
+        <p id="repo-note" class="note" hidden>Live GitHub didn't answer. Showing a saved list.</p>
+        <ul class="repos" id="repo-list">
+          <li class="repo">
+            <h3><a href="https://github.com/LunaticProgrammer/route-optimizer">route-optimizer</a></h3>
+            <p class="meta">Python · Updated <time datetime="2025-01-19">Jan 2025</time></p>
+          </li>
+          <li class="repo">
+            <h3><a href="https://github.com/LunaticProgrammer/atlys-scraper">atlys-scraper</a></h3>
+            <p class="meta">Python · Updated <time datetime="2024-12-26">Dec 2024</time></p>
+          </li>
+          <li class="repo">
+            <h3><a href="https://github.com/LunaticProgrammer/aportfolio">aportfolio</a></h3>
+            <p class="meta">HTML · Updated <time datetime="2024-06-19">Jun 2024</time></p>
+          </li>
+          <li class="repo">
+            <h3><a href="https://github.com/LunaticProgrammer/campman">campman</a></h3>
+            <p class="meta">TypeScript · Updated <time datetime="2023-11-13">Nov 2023</time></p>
+          </li>
+          <li class="repo">
+            <h3><a href="https://github.com/LunaticProgrammer/lib-api-nest-container">lib-api-nest-container</a></h3>
+            <p class="desc">Library api containing api tests and is dockerized for easy usage</p>
+            <p class="meta">TypeScript · Updated <time datetime="2023-11-07">Nov 2023</time></p>
+          </li>
+          <li class="repo">
+            <h3><a href="https://github.com/LunaticProgrammer/medichain">medichain</a></h3>
+            <p class="desc">Blockchain based application for remote auditing and preventing drug counterfeiting in a medicine supply chain</p>
+            <p class="meta">TypeScript · Updated <time datetime="2023-10-27">Oct 2023</time></p>
+          </li>
+        </ul>
+        <p class="more"><a href="https://github.com/LunaticProgrammer?tab=repositories">All public repositories</a></p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="life" aria-labelledby="life-heading">
+      <div class="wrap">
+        <p class="index">04</p>
+        <h2 id="life-heading" tabindex="-1">Off the clock</h2>
+        <ul class="life">
+          <li>
+            <p class="life-title">Lunatic Gamer</p>
+            <p>I play on a PS5. Also LunaticG.</p>
+          </li>
+          <li>
+            <p class="life-title">A cat</p>
+            <p>I have a cat.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reveal" id="elsewhere" aria-labelledby="else-heading">
+      <div class="wrap">
+        <p class="index">05</p>
+        <h2 id="else-heading" tabindex="-1">Elsewhere</h2>
+        <p class="measure">The other places I'm online.</p>
+        <ul class="linklist">
+          <li><a href="https://github.com/LunaticProgrammer" rel="me noopener noreferrer"><span>GitHub</span><span class="handle">LunaticProgrammer</span></a></li>
+          <li><a href="https://x.com/varnitsharma3" rel="me noopener noreferrer"><span>X</span><span class="handle">varnitsharma3</span></a></li>
+          <li><a href="https://www.linkedin.com/in/varnitsharma-ai" rel="me noopener noreferrer"><span>LinkedIn</span><span class="handle">varnitsharma-ai</span></a></li>
+          <li><a href="https://medium.com/@varnitsharma-102" rel="me noopener noreferrer"><span>Medium</span><span class="handle">varnitsharma-102</span></a></li>
+          <li><a href="https://dev.to/lunaticprogrammer" rel="me noopener noreferrer"><span>dev.to</span><span class="handle">lunaticprogrammer</span></a></li>
+          <li><a href="https://www.youtube.com/@varnitsharma5045" rel="me noopener noreferrer"><span>YouTube</span><span class="handle">varnitsharma5045</span></a></li>
+          <li><a href="https://www.instagram.com/thefrustrateddev" rel="me noopener noreferrer"><span>Instagram</span><span class="handle">thefrustrateddev</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact reveal" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <p class="index">06</p>
+        <h2 id="contact-heading" tabindex="-1">Say hello.</h2>
+        <p class="lede">Reach out on X or LinkedIn. Roles, gigs, and conversations about agents.</p>
+        <p class="measure">This page has no form and no email. Those two links are the way in.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://x.com/varnitsharma3">X <span class="btn-meta">@varnitsharma3</span></a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/varnitsharma-ai">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <p>Varnit Sharma · Sane code. Lunatic ideas.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <dialog id="palette" aria-labelledby="palette-title">
+    <div class="pal-top">
+      <p id="palette-title">Console</p>
+      <form method="dialog">
+        <button class="text-btn" type="submit" value="cancel">Close</button>
+      </form>
+    </div>
+    <div class="pal-line">
+      <label class="prompt" for="pal-input">lunatic@gate:~$</label>
+      <input id="pal-input" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="true" aria-controls="pal-list" aria-describedby="pal-help" placeholder="Type a command. Try help.">
+    </div>
+    <p id="pal-help" class="sr-only">Arrow keys move. Enter runs a command. Escape closes.</p>
+    <div id="pal-log" aria-live="polite"></div>
+    <div class="pal-scroll">
+      <ul id="pal-list" role="listbox" aria-label="Commands"></ul>
+    </div>
+  </dialog>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
